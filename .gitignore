@@ -1,0 +1,44 @@
+/# %% [markdown].py
+/.vscode
+/all_data.pkl
+/all_heatmaps_data.pkl
+/Analysis1-matlab.ipynb
+/Analysis1-matlabisss.ipynb
+/Analysis1.2.ipynb
+/Analysis1.3.ipynb
+/Analysis1.4.ipynb
+/Analysis1.5.1.1.ipynb
+/Analysis1.5.1.ipynb
+/Analysis1.5.2.ipynb
+/Analysis1.5.ipynb
+/Analysis1.6 copy.ipynb
+/Analysis1.6.ipynb
+/Analysis1.7.1.ipynb
+/Analysis1.7.ipynb
+/Analysis1.8.1.ipynb
+/Analysis1.8.ipynb
+/Analysis_Clean_v25.ipynb
+/best_cnn_lstm_model.h5
+/best_heatmap_LCE_model.h5
+/CSC1-01.ncs
+/DCE
+/final_dataset.7z
+/final_dataset.pkl
+/FMProcessing (1).ipynb
+/Govanni
+/heatmaps_LCE.pkl
+/LCE
+/LFP_Position_Analysis.ipynb
+/mon_script.py
+/random_windows.pkl
+/recording_folders.pkl
+/recording_sheet_M2_Giovanni_Fullmetal_1.xlsx
+/reset_windows.pkl
+/ScriptNeuraMat_doorcells_V2_complete.py
+/test_neuralynx_pipeline.py
+/ThetaPhaseReset.zip
+/TT1-01.ntt
+/TT2-01.ntt
+/Untitled-1.ipynb
+/VT1.nvt
+/__pycache__
